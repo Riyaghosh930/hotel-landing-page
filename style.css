@@ -8,3 +8,31 @@
   height: auto;
   background-color: #121212;  
 }
+nav .logo{
+    width: 100%;
+    height: 40;
+    opacity: 1;
+    top: 3.5px;
+    padding-left: 10vw;
+    padding-top: 30px;
+    display: flex;
+    }
+nav ul{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    padding-left: 10% 20%;
+    padding-bottom: 10% 20%;
+    padding-top: 0vh;
+    gap: 2px;
+    justify-content: space-around;
+    list-style: none;
+    
+}
+
+nav ul li a{
+    text-decoration: none;
+    padding: 0px 0px;
+    color: #FFFFFF;
+    justify-content: space-between;
+    }
